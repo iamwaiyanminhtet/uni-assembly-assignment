@@ -1,0 +1,14 @@
+services:
+  assembly:
+    build: .
+    container_name: assembly_container
+
+    platform: linux/amd64
+
+    volumes:
+      - ./:/workspace
+
+    working_dir: /workspace
+
+    tty: true
+    stdin_open: true
